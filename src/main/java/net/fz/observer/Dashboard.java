@@ -4,7 +4,7 @@ import java.io.PrintStream;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
-import ma.enset.neural.core.NeuralNetwork;
+import net.fz.core.NeuralNetwork;
 
 /** Tableau de bord : conserve l'historique et affiche des statistiques. */
 public class Dashboard implements NetworkObserver {
